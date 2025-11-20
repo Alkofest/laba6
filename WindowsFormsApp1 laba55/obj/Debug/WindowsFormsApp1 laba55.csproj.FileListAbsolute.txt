@@ -1,0 +1,20 @@
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\WindowsFormsApp1 laba55.exe.config
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\WindowsFormsApp1 laba55.exe
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\WindowsFormsApp1 laba55.pdb
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.DevIl.dll
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.FreeGlut.dll
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.OpenGl.dll
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.Platform.Windows.dll
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.DevIl.xml
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.FreeGlut.xml
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.OpenGl.xml
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\bin\Debug\Tao.Platform.Windows.xml
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1 laba55.csproj.AssemblyReference.cache
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1_laba55.Form1.resources
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1_laba55.Properties.Resources.resources
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1 laba55.csproj.GenerateResource.cache
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1 laba55.csproj.CoreCompileInputs.cache
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsF.5783BD55.Up2Date
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1 laba55.exe
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1 laba55.pdb
+C:\Users\Мария\Desktop\3 курс\алгоритмизация и програм\WindowsFormsApp1 laba55\WindowsFormsApp1 laba55\obj\Debug\WindowsFormsApp1_laba55.Form2.resources
